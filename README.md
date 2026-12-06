@@ -8,8 +8,8 @@ Ward-Beck Systems sub-assembly SA14-277. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-277 - SA14-277`
-- `14-277B - SA14-277`
+- [14-277 - SA14-277](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-277%20-%20SA14-277/)
+- [14-277B - SA14-277](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-277B%20-%20SA14-277/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
